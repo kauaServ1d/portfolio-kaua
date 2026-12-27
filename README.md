@@ -2,7 +2,7 @@
 
 Página de portfólio profissional de **Kauã Silva de Souza Levino**, Técnico em Desenvolvimento de Sistemas (Paulínia — SP).
 
-**Portfólio online:** https://muse.ai/s/portfolio-do-kaua-xbxt74hrxyxnxdht/9b2x-a3tcUmTP4biYxswHltUtGj-i2kiRFKOmtQNSok
+**Portfólio online:** https://kauaserv1d.github.io/portfolio-kaua/
 
 **GitHub:** https://github.com/kauaServ1d
 **LinkedIn:** https://www.linkedin.com/in/kauã-silva-de-souza-levino-679a1b322
